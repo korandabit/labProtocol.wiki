@@ -1,8 +1,5 @@
 # Protocol
-## lab and department overhead
-for credit: paper at the end.
-lab orientation things [protocol]
-Lab meetings, present once.
+This is a general overview. You need to know some stuff about the lab, the project, and your expectations. If you have a question and there's not an answer here, let someone know. :)
 
 ## Project overhead
 
