@@ -1,7 +1,7 @@
 Welcome to the labProtocol wiki!
 
-Protocol
-•	lab and department overheads.
+# Protocol
+## lab and department overheads.
 o	for credit: paper at the end.
 o	lab orientation things [protocol]
 o	Lab meetings, present once.
