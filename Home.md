@@ -6,7 +6,7 @@ Lab meetings, present once.
 
 ## Project overhead
 
-###Project folder
+### Project folder
 	Have access
 	Understand its structure (readme files)
 •	Know when/where to read/write
