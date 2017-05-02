@@ -1,0 +1,1 @@
+This page details aspects of the project folder.
