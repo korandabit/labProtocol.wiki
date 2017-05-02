@@ -1,5 +1,5 @@
 # Protocol
-This is a general overview. You need to know some stuff about the lab, the project, and your expectations. If you have a question and there's not an answer here, let someone know. :) [[LCNL protocol|overhead]]
+This is a general overview. You need to know some stuff about the lab, the project, and your expectations. If you have a question and there's not an answer here, let someone know. :) [[lab protocol|lab protocol]]
 
 ## Project overhead
 
