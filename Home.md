@@ -3,7 +3,9 @@
 for credit: paper at the end.
 lab orientation things [protocol]
 Lab meetings, present once.
+
 ## Project overhead
+
 ###Project folder
 	Have access
 	Understand its structure (readme files)
