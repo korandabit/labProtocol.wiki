@@ -1,19 +1,17 @@
-Welcome to the labProtocol wiki!
-
 # Protocol
-## lab and department overheads.
-o	for credit: paper at the end.
-o	lab orientation things [protocol]
-o	Lab meetings, present once.
-•	Project overhead
-o	Project folder
+## lab and department overhead
+for credit: paper at the end.
+lab orientation things [protocol]
+Lab meetings, present once.
+## Project overhead
+###Project folder
 	Have access
 	Understand its structure (readme files)
 •	Know when/where to read/write
 o	What’s your and others’ responsibilities?
 	You vs. primary project manager (Mark)
 	Peers (other RAs) or other project managers (grad students or PIs)
-•	design experiment
+##design experiment
 o	Stimuli are controlled for visual features (all made the same), normed if necessary.
 	Something better than pixton
 	Python scripts
@@ -22,19 +20,19 @@ o	IV and controls: Counterbalance made; experimental versions made.
 o	Expeeriment design
 	Eprime or python
 o	DV and controls: measures in place and tested.
-•	set up, run experiment.
+##set up, run experiment.
 o	Updated counterbalance version administered identically to all participants.
 o	log and report all runtime data, errors, participant log, daily.
 	Input all 100% unambiguous data points (e.g. e-prime; debrief questions)
 	Operationalize data entry for subjective (e.g. named responses).
 o	Report on experiment log on box.com
-•	code data.
+##code data.
 o	Coding criteria defined.
 o	Coders trained
 o	Subset coded for intercoder reliability.
-•	process data.
+##process data.
 o	Read/clean r code
 o	R summary statistics
-•	report results.
+##report results.
 o	Make/modify figures in R.
 o	Set up/modify poster templates.
