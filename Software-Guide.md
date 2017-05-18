@@ -124,3 +124,26 @@ There are a lot of YouTube tutorials about Praat.  I found [this one](https://ww
 * Debug channel: Always an option.  
 
 
+# **MATLAB**  
+## About:  
+MATLAB is a programming language/environment typically used for numerical computing.   
+## Where to find it/installation/use:
+If you are a student or faculty member, you can download MATLAB for free, [here](https://software.wisc.edu/cgi-bin/ssl/csl.cgi).  You will need an installation key and an activation key, both of which can be found on this site.  
+**HINT**: Mind that you choose the correct keys for the year and version of MATLAB you choose to download!  
+## Resources: 
+* At the DoIt Tech Store, you can [schedule a meeting](https://at.doit.wisc.edu/training/software-training-for-students/ask-a-trainer-topics/) with a MATLAB pro. 
+* The MATLAB [YouTube channel](https://www.youtube.com/user/MATLAB) has some training videos (if you scroll down far enough, there is a specific playlist for tutorials.)  
+  
+  
+# **Chronset**  
+## About:  
+Chronset is a program which detects voice onset times for short audio files, created by researchers at the Basque Center on Cognition, Brain, and Language. 
+## Where to find it/installation:  
+There is an online [platform](www.bcbl.eu/databases/chronset).  If preferred, you can download the source code from the same page, which needs to be run through MATLAB.
+## Use:   
+To use the online program, put up to 500 .WAV files in a ZIP folder with no subdirectory structure (i.e. no folders within the folder).  Then, upload this folder to the Chronset site and enter your email address.  You will eventually receive a .txt file attached to an email containing the names of your files and their VOTs (this may take up to an entire day depending on how many files you uploaded and how many are ahead of yours in the queue).  
+## Common issues: 
+**Upload specifications**: .ZIP folder; no subdirectory structure; up to 500 short audio files (around 2-3 seconds); must be a .WAV file; folder must be less than 500MB in size.  
+**MATLAB riddle**: As of Summer 2017, we are currently working on making the offline source code for Chronset functional.  Stay posted for updates.  
+## Resources: 
+The creators of Chronset can be reached via email at chronset@bcbl.eu.  
