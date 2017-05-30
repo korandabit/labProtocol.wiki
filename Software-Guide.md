@@ -115,8 +115,8 @@ A few basic functions:
 ![](http://i.imgur.com/ZAYkKFk.png)  
 To zoom back out, click the small button that says ‘out’.  
 * **Crop**: To crop an audio file, highlight the section _you want to get rid of_.  Then, click the drop down tab, ‘Select’ at the top of the screen.  Choose ‘Move start of selection to nearest zero crossing’.  Then click ‘Select’ again- this time, click ‘Move end of selection to nearest zero crossing.’  Then, click ‘Edit’, then ‘Cut’.  The sound file should be reduced to only the selected portion.  Highlight the entire audio, click ‘File’, then ‘Extract selected sound (preserve times)’.  This adds this new segment to the Object List.  Then, in the list, highlight the new file, and click ‘Save’ on the top of the window, then ‘Save as .WAV file’ (usually, unless you want another file format.)  You have to make sure to manually type “filename.WAV”; otherwise, it won’t save as a .WAV file.  This creates a new file in the folder containing the parent file it was cropped from.  If you name it with the same file name as the parent file, it will overwrite that file.  
-## Resources:  
-* Praat tutorials: 
+## Resources  
+* Praat tutorials 
 Very brief [overview](http://www.fon.hum.uva.nl/praat/manual/Intro.html) of a lot of basic Praat functions.
 More in-depth [tutorial](http://savethevowels.org/praat/UsingPraatforLinguisticResearchLatest.pdf)
 There are a lot of YouTube tutorials about Praat.  I found [this one](https://www.youtube.com/watch?v=GZMeCEzq2jc) helpful for learning how to determine VOT.  
@@ -125,7 +125,7 @@ There are a lot of YouTube tutorials about Praat.  I found [this one](https://ww
 
 
 # **MATLAB**  
-## About:  
+## About  
 MATLAB is a programming language/environment typically used for numerical computing.   
 ## Where to find it/installation/use:
 If you are a student or faculty member, you can download MATLAB for free, [here](https://software.wisc.edu/cgi-bin/ssl/csl.cgi).  You will need an installation key and an activation key, both of which can be found on this site.  
@@ -136,14 +136,17 @@ If you are a student or faculty member, you can download MATLAB for free, [here]
   
   
 # **Chronset**  
-## About:  
+## About 
 Chronset is a program which detects voice onset times for short audio files, created by researchers at the Basque Center on Cognition, Brain, and Language. 
 ## Where to find it/installation:  
 There is an online [platform](www.bcbl.eu/databases/chronset).  If preferred, you can download the source code from the same page, which needs to be run through MATLAB.
-## Use:   
+## Use   
 To use the online program, put up to 500 .WAV files in a ZIP folder with no subdirectory structure (i.e. no folders within the folder).  Then, upload this folder to the Chronset site and enter your email address.  You will eventually receive a .txt file attached to an email containing the names of your files and their VOTs (this may take up to an entire day depending on how many files you uploaded and how many are ahead of yours in the queue).  
 ## Common issues: 
 **Upload specifications**: .ZIP folder; no subdirectory structure; up to 500 short audio files (around 2-3 seconds); must be a .WAV file; folder must be less than 500MB in size.  
 **MATLAB riddle**: As of Summer 2017, we are currently working on making the offline source code for Chronset functional.  Stay posted for updates.  
-## Resources: 
+## Resources 
 The creators of Chronset can be reached via email at chronset@bcbl.eu.  
+
+## Additional resources for coding
+[coding best practices](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)
