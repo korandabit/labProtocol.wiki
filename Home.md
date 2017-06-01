@@ -1,4 +1,3 @@
-# Protocol
 This is an overview meant to provide context and guidance for working in the Language and Cognitive Neuroscience lab, tailored to the projects I'm currently running. The goal is to familiarize you with the purpose, methods, and expectations for tasks. You may work on one or more projects, by yourself or with other Research Assistants, graduate students or PIs (Maryellen MacDonald; Mark Seidenberg).
 
 ## Project
