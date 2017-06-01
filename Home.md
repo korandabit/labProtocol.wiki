@@ -4,7 +4,7 @@ This is an overview meant to provide context and guidance for working in the Lan
 A project is defined broadly by a research question, and will contain a series of experiments that often share the same method. Each experiment will go through a process of design, experimenting, analyzing, and reporting results. The amount and nature of work at each stage depends largely on how similar the study is from something that's been done before, either in or outside this lab.
 
 #### Folder access
-The structure of a project folder reflects the general flow of stages and experiments. Each experiment is a separate folder, containing folders for each stage (design, experiment, analysis). Since presentations, whether reporting a subset or all of the results, speak to the broader research question, they are consolidated in a single folder outside the individual experiments. Your access to folders will be at the broadest level relevant to the task at hand. So, if I ask you to help me design experiment 4 in a project called "Word Choice", I'll share the design folder inside the experiment 4 folder, with you.
+The structure of a project folder reflects the general flow of stages and experiments. Each experiment is a separate folder, containing folders for each stage (design, experiment, analysis). Your access to folders will be at the broadest level relevant to the task at hand. So, if I ask you to help me design experiment 4 in a project called "Word Choice", I'll share the design folder inside the experiment 4 folder, with you.
 #### How to use the folder
 Each project contains a single _README.txt file. This file contains all instructions and notes related to the project.
 
