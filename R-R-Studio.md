@@ -7,8 +7,7 @@ It is easiest to use R-Studio to run _R_. Here is an example of what R-Studio lo
 In the top left box, you can open or write code; however, this box does not alter the data set.  In the Console box, you can run lines of code which perform analyses on the data set.  The boxes on the right display information about your data, terms you’ve assigned values to, packages available to you, and plots/graphs/charts you create. 
 Here are a few basic functions:
 * **Install libraries**: The first time you run _R_, you will want to install any libraries you will be using.  
-```r
-    install.packages("lmerTest")  
+```r    install.packages("lmerTest")  
     install.packages("lme4")  
     install.packages("psych")  
     install.packages("ggplot2")  
