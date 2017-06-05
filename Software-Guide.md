@@ -63,8 +63,9 @@ It is easiest to use R-Studio to run _R_. Here is an example of what R-Studio lo
 ![](http://i.imgur.com/eRrRCW7.png)  
 In the top left box, you can open or write code; however, this box does not alter the data set.  In the Console box, you can run lines of code which perform analyses on the data set.  The boxes on the right display information about your data, terms you’ve assigned values to, packages available to you, and plots/graphs/charts you create. 
 Here are a few basic functions:
-* **Install libraries**: The first time you run _R_, you will want to install any libraries you will be using. 
-'''r 
+* **Install libraries**: The first time you run _R_, you will want to install any libraries you will be using.  
+
+'''
     install.packages("lmerTest")  
     install.packages("lme4")  
     install.packages("psych")  
@@ -72,6 +73,7 @@ Here are a few basic functions:
     install.packages("lmSupport")  
     install.packages("rmarkdown")  
 '''
+
 You only need to do this once, ever (unless you need to troubleshoot individual packages).
 * **Activate libraries**: At the beginning of each session, you need to activate the libraries you will be using.  
     library(lme4)  
