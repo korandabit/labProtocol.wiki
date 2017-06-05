@@ -1,4 +1,4 @@
-E-Prime (2.0) is a platform used to create and run behavioral experiments.  Thanks to its “drag and drop” format and prespecified functions, it is an efficient/accessible alternative to writing code. 
+E-Prime (2.0) is a platform used to create and run behavioral experiments.  Thanks to its “drag and drop” format and prespecified functions, it is an accessible alternative to writing code and a way to quickly get a basic cognitive experiment up and running. 
 
 ## Where to find it
 E-Prime 2.0 is installed on the center PC (facing the windows) in the LCNL RA office.  It is also installed on all computers in the 2nd floor running rooms.  It can also be downloaded [here](http://www.pstnet.com/about.cfm?ID=173) as a trial version, which you can run up to 20 times without a serial number.  It may be helpful to have the trial version installed on a personal device, to be able to open and look at E-Prime data files without coming into the lab.    
@@ -30,4 +30,4 @@ YouTube is often a great resource.  The [PST Channel](https://www.youtube.com/ch
   
 ## **E-Prime 3.0**  
 
-E-Prime 3.0 is the newest iteration of E-Prime.  As of Spring 2017, the LCNL does not have a licensed version of EP3.  One can download a trial version [here](http://www.psychmate.com/net/pstnet/demos/eprime/RequestDemo.aspx), which can only be used in Evaluation mode (i.e., you cannot create or run custom experiment scripts with this trial version.)
+E-Prime 3.0 is the newest version.  As of Spring 2017, the LCNL does not have a licensed version of EP3.  One can download a trial version [here](http://www.psychmate.com/net/pstnet/demos/eprime/RequestDemo.aspx), which can only be used in Evaluation mode (i.e., you cannot create or run custom experiment scripts with this trial version.)
