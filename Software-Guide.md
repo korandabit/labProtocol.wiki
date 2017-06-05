@@ -1,39 +1,37 @@
 # **Excel**
-## About: 
 MS Excel is a spreadsheet tool developed by Microsoft.  In the lab, it is typically used to record, organize, and code data and to perform basic analyses.  
 ## Where to find it/installation: 
 Excel is installed on all computers in the RA office and in the 2nd floor running rooms.  It’s very unlikely you will ever need to install Excel, but if you do, you can get it the whole Microsoft package for free [here](https://software.wisc.edu/cgi-bin/ssl/csl.cgi) in the Campus Software Library (you need to log in with your WiscID.)  
-## Use:  
+## Use
 Some basic Excel skills include creating/moving/deleting columns, entering data, sorting data in a column, and saving spreadsheets. If you are totally new to Excel and not familiar with these, check out the tutorials under the Resources header at the bottom of this entry.  
-* **Create a table**:
+* **Create a table**
 You can create a table in Excel by highlighting the data you want to be in the table, then clicking “Format as Table” in the right/center of the upper bar under the Home tab.  (Or highlight, then “Insert” > “Table”).  Choose the style of table you’d like to use, then click Yes to confirm you’d like to use the highlighted data in the table.  The table format allows you to easily sort data—each column header should have a dropdown menu built into it, which allows you to sort/filter the contents of the column.   
-* **Create a pivot table**: 
+* **Create a pivot table**
 Highlight the data you want to appear in the pivot table, then click the Insert tab, then click the leftmost “PivotTable” button.  Select “New worksheet” if you want the PivotTable to appear on a new tab of your spreadsheet.  You will see a blank worksheet, and a bar on the right with a checklist of all your column headers.  Drag these into the boxes below to form your table.  Where you drop them depends on your specific objectives; the best way to figure this out is to just play around with it a little.  You can remove headers from the lower boxes by unchecking them in the checklist or by dragging and dropping them onto the checklist.
-* **Create a chart or graph from a pivot table**: 
+* **Create a chart or graph from a pivot table**
 You can create a chart or a graph from a pivot table by clicking the “Insert” tab and then choosing “Chart” or “PivotChart”. 
-* **Perform basic analyses**:  
+* **Perform basic analyses**
 You can perform some basic analyses (sum, mean, standard deviation, etc.) using the buttons under the “Formulas” tab, or by entering a function directly.  [Here](https://support.office.com/en-us/article/Excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188) is a list of functions provided by MS Office Support.  There are even functions for some statistical analyses such as Chi tests, F-tests, etc.  
-## Resources: 
+## Resources
 * MS Office Support provides some [tutorials](https://support.office.com/en-us/excel) on basic Excel functions, including PivotTables.
 * At the DoIt Tech Store, you can [schedule a meeting](https://at.doit.wisc.edu/training/software-training-for-students/ask-a-trainer-topics/) with an Excel pro. 
 * Maybe somewhat outdated (2010), but [this](https://www.youtube.com/watch?v=-SnBlC_1tSk) is a great YouTube video for the absolute beginner.  
   
   
 # **E-Prime 2.0**  
-## About:  
 E-Prime is a platform used to create and run behavioral experiments.  Thanks to its “drag and drop” format and prespecified functions, it is an efficient/accessible alternative to writing code.
-## Where to find it: 
+## Where to find it
 E-Prime 2.0 is installed on the center PC (facing the windows) in the LCNL RA office.  It is also installed on all computers in the 2nd floor running rooms.  It can also be downloaded [here](http://www.pstnet.com/about.cfm?ID=173) as a trial version, which you can run up to 20 times without a serial number.  It may be helpful to have the trial version installed on a personal device, to be able to open and look at E-Prime data files without coming into the lab.    
-## Installation/use:
+## Installation/use
 When installing and running E-Prime, you must have the Product Key inserted in the USB drive of the computer you’re using.  LCNL has two of these—both are USB flash drives attached to floppy disks (one is purple, one is green.)  One of these is typically in the RA room, while the other is usually in one of the running rooms on 2nd floor.  If you don’t find one in either of these places, check in right-most metal cabinet in the RA office.  (There is also a yellow E-Prime Product Key which is not functional.)
 When installing E-Prime for the first time, you will need a link to the download, and LCNL's Licensing information (User, Institution, and Serial Number).  
-## Terminology:  
+## Terminology
 * .es2 File: This is an E-Studio file, i.e. where you create and edit your experiment.   
 *  .ebs2 File: This is an E-Run file.  Clicking on a .ebs2 file will immediately launch your experiment; this is used for running participants. 
 * .edat File: This is your data output file.  It records information such as participant number, trial number, date/time, and any other numerical data you've asked E-Prime to record. 
-## Common issues:  
+## Common issues
 * **Clicking too fast**:  If you are running an experiment with no other bugs, and it suddenly crashes and displays a “Runtime error”, it is possible this occurred because you (or the participant) were advancing through the slides (e.g. clicking the mouse or hitting the space bar) too quickly.  There is no known solution to this error besides doing one’s best not to advance through the slides so rapidly.  
-* **Files in wrong folder**:  If you have a List which references image files, the files either need to be in the same folder as the script you are running, or the folder they are in needs to be specified.  For instance, if your List contains a the filenames of images, the experiment will only run if the images are in the same folder as they script they are in.  If they are not in the same folder, you need to tell E-Prime which folder they’re in!  Go to List Properties > General, then add the folder name before the name of the attribute—for instance: Filename: images\Image.JPG.  
+* **Files in wrong folder**  If you have a List which references image files, the files either need to be in the same folder as the script you are running, or the folder they are in needs to be specified.  For instance, if your List contains a the filenames of images, the experiment will only run if the images are in the same folder as they script they are in.  If they are not in the same folder, you need to tell E-Prime which folder they’re in!  Go to List Properties > General, then add the folder name before the name of the attribute—for instance: Filename: images\Image.JPG.  
 **HINT**: Make sure your files are named correctly/the correct file type (e.g. .JPG, .PNG) in the List!  Typos = errors. 
 * **Microphone not plugged in**:  Since we are a lab which is generally interested in language, many of our experiments involve recording speech.  We use Blue Snowball microphones for this.  These can usually be found in one of the 2nd floor running rooms, in the right-most cabinet in the RA office, or plugged into one of the RA office computers.  If you run an E-Prime experiment with has a “Voice Input” function on any of the slides, you will encounter an error if you don’t have a microphone plugged into a USB port on the computer you’re using.  You don’t need the microphone to create the script, just to run it.  
 * **Microphone/Mouse/Keyboard not added as input device**: It’s also important to make sure any devices participants will be using during the experiment are added as “Input devices” in your E-Prime experiment.  To add an input device, double click on the purple Experiment icon at the top of the Structure box.  Then, click the tab called ‘Devices’.  If the mouse/keyboard/microphone is not listed as a device and you plan to use it, click ‘Add’ at the bottom left of the screen, then select the device. If you do not do this, you will either receive an error, or these devices will be non-functional during the experiment.  
