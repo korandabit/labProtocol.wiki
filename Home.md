@@ -31,7 +31,7 @@ However, if there is not enough information for you to go forward for whatever r
 >I've been working on TASK A. I successfully did *some of the steps*. I can't do *the next step* because of *a thing*. I tried doing A, B, C, I googled "J K and L" and it seems to be a problem specifically about *this thing*. What should I try next?
 
 **How to get something you need from someone else**
-Much of the work requires collaborating with people, and they have work you depend on. If others' lack of progress is holding you up, it can be awkward, but more importantly, it's unproductive. This will naturally happen, because we're all very busy people, but please don't let it hamper your productivity. Gently, briefly, and quickly send reminders as needed. If you're working on task A and another person, whether an RA or a PI, is responsible for information or task B, and it's holding you up, send the following:
+Gently, briefly, and quickly send reminders as needed. If you're working on task A and another person, whether an RA or a PI, is responsible for information or task B, and it's holding you up, send the following:
 
 >Dear X, 
 >I'm working on task A. Just wanted to see where we were at with task B. Let me know if there's anything I can do to help and/or when I should expect it, so that I can plan accordingly. 
