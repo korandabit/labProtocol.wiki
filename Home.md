@@ -9,7 +9,7 @@ The structure of a project folder reflects the general flow of stages and experi
 Note: Each project contains a single _README.txt file. This file contains all instructions and notes related to the project. Familiarize yourself with this document, and document anything that happens with the experiment that isn't already documented, including problems, solutions, changes and updates.
 
 ## Expectations and Responsibilities
-You're hired for independent work. (INCOMPLETE PARAGRAPH)
+One of the biggest reasons we wanted you to work in this lab is your potential for independent work. 
 
 Most of the work you'll do can generally be defined in terms of tasks. A task might be to find 20 pictures that contain kitchen objects, to compare two columns of data between spreadsheets, or to watch and code video files. They might take twenty minutes and be due the end of the week, or they might take months and be due after finals, this semester. You should always have a fairly clear idea of what is expected of you for a given task. If you don't, do not hesitate to ask for clarification from whoever is overseeing the project. It is their job to make sure this is communicated clearly. The time to clarify is anytime you realize you're uncertain. The best time to clarify is immediately when you receive a task.
 
@@ -28,7 +28,7 @@ Receiving tasks is the best time to clarify questions, but you may not know what
 However, if there is not enough information for you to go forward for whatever reason, do not hesitate to ask. Task completion is far more important that work being stalled by a complicated problem. Whether another RA, Grad student, or PI, we all strive to maximize communication so that work can be done efficiently. Minimize the time you spend thinking about whether or not to ask or how to ask. This is so important, I'm outlining a template here that you can copy/paste/modify as you like. Short and to the point is ALWAYS a good email/slack message. 
 
 **How to ask for help, information**
->I've been working on *THIS TASK*. I successfully did *A STEP*. I can't do **ANOTHER STEP** because of X. What is something I can try
+>I've been working on TASK A. I successfully did *some of the steps*. I can't do *the next step* because of *a thing*. I tried doing A, B, C, I googled "J K and L" and it seems to be a problem specifically about *this thing*. What should I try next?
 
 **How to get something you need from someone else**
 Much of the work requires collaborating with people, and they have work you depend on. If others' lack of progress is holding you up, it can be awkward, but more importantly, it's unproductive. This will naturally happen, because we're all very busy people, but please don't let it hamper your productivity. Gently, briefly, and quickly send reminders as needed. If you're working on task A and another person, whether an RA or a PI, is responsible for information or task B, and it's holding you up, send the following:
