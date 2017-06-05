@@ -1,6 +1,6 @@
 # **Praat**  
 Praat is a free software developed by the University of Amsterdam used to display, analyze, and edit audio files.  We have used it in the lab to measure voice onset times, but it has many other uses.  You can also write scripts within Praat to avoid manually analyzing files.  
-## Where to find it/installation:   
+## Where to find it/installation  
 Praat is installed on one of the RA office computers (the right-most one furthest from the doorway?).  Otherwise, it is free to download [here](http://www.fon.hum.uva.nl/praat/download_win.html). You do not need any activation key or license.
 ## Use
 Here is an example of what Praat looks like with an audio file open: 
