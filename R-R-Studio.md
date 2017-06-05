@@ -7,7 +7,6 @@ It is easiest to use R-Studio to run _R_. Here is an example of what R-Studio lo
 In the top left box, you can open or write code; however, this box does not alter the data set.  In the Console box, you can run lines of code which perform analyses on the data set.  The boxes on the right display information about your data, terms you’ve assigned values to, packages available to you, and plots/graphs/charts you create. 
 Here are a few basic functions:
 * **Install libraries**: The first time you run _R_, you will want to install any libraries you will be using.  
-
 ```r
     install.packages("lmerTest")  
     install.packages("lme4")  
@@ -16,21 +15,26 @@ Here are a few basic functions:
     install.packages("lmSupport")  
     install.packages("rmarkdown")  
 ```
-
 You only need to do this once, ever (unless you need to troubleshoot individual packages).
 * **Activate libraries**: At the beginning of each session, you need to activate the libraries you will be using.  
+```r
     library(lme4)  
     library(psych)  
     library(lmerTest)  
     library(ggplot2)  
     library(lmSupport)  
+```
 * **Read in data set**:  You need to tell _R_ what data set (i.e. .CSV file) you will be analyzing.  Reading this into R will look roughly similar to this:  
+```r
 exp.path <- "C:\\Users\\USERNAME\\FOLDER\\CSV-NAME.csv"  
 exp <- read.csv(file = exp.path, header = T)  
+```
 This tells the program where your data set is, what it’s called, and that it has columns that have names.  
 * **Annotations**: Any text which follows a # in _R_ is considered annotation—i.e., notes to yourself within a script that don’t “do anything”.  This is helpful for remembering what specific commands do, or asking questions someone else may later help with.  
-For example, exp <- read.csv(file = exp.path, header = T) could come with an annotation which says
-#this reads in the data file.  Annotated text appears green in R Studio.  
+Annotated text appears green in R Studio.
+```r
+exp <- read.csv(file = exp.path, header = T) # this reads in the data file.
+```    
 ## Common issues
 * **File type**: Your data set needs to be in CSV (comma separated values) format.  You can convert from an .xls file to a .csv using the Excel Save As function.  
 * **Syntax**: _R_ syntax may be a bit strange if you're used to other coding languages.  [Here](http://www.computerworld.com/article/2497319/business-intelligence-beginner-s-guide-to-r-syntax-quirks-you-ll-want-to-know.html) is an article going over some of these nuances.  
