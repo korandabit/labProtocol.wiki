@@ -1,6 +1,6 @@
 # **Excel**
 MS Excel is a spreadsheet tool developed by Microsoft.  In the lab, it is typically used to record, organize, and code data and to perform basic analyses.  
-## Where to find it/installation: 
+## Where to find it/installation 
 Excel is installed on all computers in the RA office and in the 2nd floor running rooms.  It’s very unlikely you will ever need to install Excel, but if you do, you can get it the whole Microsoft package for free [here](https://software.wisc.edu/cgi-bin/ssl/csl.cgi) in the Campus Software Library (you need to log in with your WiscID.)  
 ## Use
 Some basic Excel skills include creating/moving/deleting columns, entering data, sorting data in a column, and saving spreadsheets. If you are totally new to Excel and not familiar with these, check out the tutorials under the Resources header at the bottom of this entry.  
