@@ -1,11 +1,11 @@
-_R_ is a free programming software/language mainly used for performing statistical analyses on data sets.  
-## Where to find it/installation: 
+_R_ is a programming language used for performing statistical analyses on data sets. It is the primary way we analyze and visualize (graphs, tables) data in our lab. To use _R_ the coding language, you need _R_ installed on your computer. To simplify much of the coding process, we also use R-Studio, which allows us to manipulate, edit, save and load code for a project.
+## Where to find it/installation
 You can download _R_ [here](https://cran.r-project.org/mirrors.html).  It asks you to choose the location geographically nearest to you, though I don't think it's super crucial to be accurate in this regard (e.g. I chose Iowa State University, but I'm pretty sure there are closer locations listed.)  You also want to download the free desktop version of [R Studio](https://www.rstudio.com/products/rstudio/download/).  You should not need an activation or installation key for either of these downloads.  As of Spring 2017 _R_ is not installed on the RA office or running room computers.  
 ## Use 
 It is easiest to use R-Studio to run _R_. Here is an example of what R-Studio looks like: 
 ![](http://i.imgur.com/eRrRCW7.png)  
 In the top left box, you can open or write code; however, this box does not alter the data set.  In the Console box, you can run lines of code which perform analyses on the data set.  The boxes on the right display information about your data, terms you’ve assigned values to, packages available to you, and plots/graphs/charts you create. 
-Here are a few basic functions:
+Basic functions
 * **Install libraries**: The first time you run _R_, you will want to install any libraries you will be using.  
 ```r
 install.packages("lmerTest")  
