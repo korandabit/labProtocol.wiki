@@ -1,4 +1,4 @@
-This is an overview meant to provide context and guidance for working in the Language and Cognitive Neuroscience lab, tailored to the projects I'm currently running. The goal is to familiarize you with the purpose, methods, and expectations for tasks. You may work on one or more projects, by yourself or with other Research Assistants, graduate students or PIs (Maryellen MacDonald; Mark Seidenberg).
+This is an overview meant to provide context and guidance for working in the Language and Cognitive Neuroscience lab, tailored to the projects I'm currently running. The goal is to familiarize you with the purpose, methods, and expectations for tasks. You may work on one or more projects, by yourself or with other Research Assistants, graduate students or PIs.
 
 ## Project
 A project is defined broadly by a research question, and will contain a series of experiments that often share the same method. Each experiment will go through stages of design, experimenting, analyzing, and reporting results. The amount and nature of work at each stage depends largely on how similar the study is from something that's been done before, either in or outside this lab. Each of these phases can happen as quickly as a week, or last as long as a semester.
@@ -51,4 +51,4 @@ Once you've acknowledged and received a task, the significant change is that I'm
 
 We can have in-person meetings anytime we need to, but I'll usually leave that to you to decide.
 
-Continue to [[Project Overview|2. Project Overview]] to learn about methods for project stages.
+**Continue to [[Project Overview|2. Project Overview]] to learn about methods for project stages.**
