@@ -6,7 +6,7 @@ A project is defined broadly by a research question, and will contain a series o
 #### Folder access
 The structure of a project folder reflects the general flow of stages and experiments. Each experiment is a separate folder, containing folders for each stage (design, experiment, analysis). Your access to folders will be at the broadest level relevant to the task at hand. So, if I ask you to help me design experiment 4 in a project called "Word Choice", I'll share the design folder inside the experiment 4 folder, with you.
 
-Note: Each project contains a single _README.txt file. [It looks like this.](../project_template/_readme.txt) This file contains all instructions and notes related to the project. Familiarize yourself with this document, and document anything that happens with the experiment that isn't already documented, including problems, solutions, changes and updates.
+Note: Each project contains a single _README.txt file. [It looks like this.](../tree/master/project_template/_readme.txt) This file contains all instructions and notes related to the project. Familiarize yourself with this document, and document anything that happens with the experiment that isn't already documented, including problems, solutions, changes and updates.
 
 ## Expectations and Responsibilities
 One of the biggest reasons we wanted you to work in this lab is your potential for independent work. 
