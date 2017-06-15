@@ -22,19 +22,18 @@ Be sure you know about how long it's going to take (hours or weeks) and when you
 * **How high of a priority is this?**
 Some tasks need to be done before anything else can move forward, while others should only be done if everything else is complete. Make sure you have a sense of what priority each task has.
 
-### Communication
-#### Current protocol for task receipt and completion.
+#### Task Transfer
 I'm a forgetful person. If you are too, that makes two of us. To maximize clarity and met expectations, here's how we'll keep track of tasks. The entire process is one of specific hand-off.
 
 * **Description:** I'll describe the task verbally, on slack/email. This will usually come at the same time as the task assignment. Ask if any of the basic expectations (those described above) are not clear.
 * **Assignment:** I'll create a "To-Do" task on slack associated with the description, assign it to you, and set a completion date. "To-do" is an app in slack that generates task events associated with users, deadlines, and other things. It lets us track complete/incomplete assignments.
 * **Receipt:**  Once you've understood the task enough to start working on it, put a **'thumbs up'** on the slack /todo. Otherwise contact me about what needs to be clarified or changed. For example, maybe I forgot you'll be gone for a week, or that it's finals week.
+* **Progress** Once you've acknowledged and received a task, document (in appropriate readme files) and keep me updated on anything that went outside our pre-specified terms. A rule of thumb is, if you've had to make a choice, record and let me know what you chose. For tasks longer than a week,  update me before the end of each week in a sentence or two on slack with 1) how far you've gotten 2) changes of plan. 
+* **Challenges** Do your best to solve problems on your own. If you're at an impasse, use one of the templates below for requesting information or help. I want you to be able to solve the task, and am always willing to help. But I want you to show me that you've tried, and thought about the issue, so that, while I'm helping you, you're also building skills for tackling the next unforeseeable problem.
 * **Completion:** Mark the "To-do" task as **'complete'** when you're done. At the same time, send me an update describing the completed task, sharing relevant files, or other.
 
-#### Working on a task
-Once you've acknowledged and received a task, the significant change is that I'm effectively not going to think about it until you tell me to. While the task is in your hands, document and keep me updated on anything that went outside our prespecified terms. A rule of thumb is, if you've had to make a choice, just let me know what you chose as you're going along (or, let me know if you are not confident in making a choice). If the task takes is going to take more than a week, **give me a weekly progress update** before the end of each week. 
-
-We can have in-person meetings anytime we need to, but I'll usually leave that to you to decide.
+#### Meetings
+Generally, we will have an initial meeting for any major project. This is a great time to be asking questions. For longer work, or if there is significant training/clarification needed I will initiate a meeting, however you are welcome to request meetings as necessary.
 
 #### Clarification
 Receiving tasks is the best time to clarify questions, but you may not know what to ask, or even that you have questions until you get started. Other times, questions or problems might come up that not even the project manager would have foreseen. Always, you're strongly encouraged to use your judgment and try to solve the problem in the moment as best you can with the resources you have available. This is where understanding the _spirit_ of a task really pays off, and is also a great way to show your ability to work independently. It's better to ask forgiveness than permission.
