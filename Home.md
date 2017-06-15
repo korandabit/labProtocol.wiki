@@ -28,11 +28,11 @@ I'm a forgetful person. If you are too, that makes two of us. To maximize clarit
 
 * **Description:** I'll describe the task verbally, on slack/email. This will usually come at the same time as the task assignment. Ask if any of the basic expectations (those described above) are not clear.
 * **Assignment:** I'll create a "To-Do" task on slack associated with the description, assign it to you, and set a completion date. "To-do" is an app in slack that generates task events associated with users, deadlines, and other things. It lets us track complete/incomplete assignments.
-* **Receipt:**  Once you've understood the task enough to start working on it, put a *'thumbs up'* on the slack /todo. Otherwise contact me about what needs to be clarified or changed. For example, maybe I forgot you'll be gone for a week, or that it's finals week.
-* **Completion:** Mark the "To-do" task as *'complete'* when you're done. At the same time, send me an update describing the completed task, sharing relevant files, or other.
+* **Receipt:**  Once you've understood the task enough to start working on it, put a **'thumbs up'** on the slack /todo. Otherwise contact me about what needs to be clarified or changed. For example, maybe I forgot you'll be gone for a week, or that it's finals week.
+* **Completion:** Mark the "To-do" task as **'complete'** when you're done. At the same time, send me an update describing the completed task, sharing relevant files, or other.
 
 #### Working on a task
-Once you've acknowledged and received a task, the significant change is that I'm effectively not going to think about it until you tell me to. While the task is in your hands, document and keep me updated on anything that went outside our prespecified terms. A rule of thumb is, if you've had to make a choice, just let me know what you chose as you're going along (or, let me know if you are not confident in making a choice). If the task takes is going to take more than a week, *give me a weekly progress update* before the end of each week. 
+Once you've acknowledged and received a task, the significant change is that I'm effectively not going to think about it until you tell me to. While the task is in your hands, document and keep me updated on anything that went outside our prespecified terms. A rule of thumb is, if you've had to make a choice, just let me know what you chose as you're going along (or, let me know if you are not confident in making a choice). If the task takes is going to take more than a week, **give me a weekly progress update** before the end of each week. 
 
 We can have in-person meetings anytime we need to, but I'll usually leave that to you to decide.
 
