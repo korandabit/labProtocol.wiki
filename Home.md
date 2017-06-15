@@ -23,6 +23,15 @@ Be sure you know about how long it's going to take (hours or weeks) and when you
 Some tasks need to be done before anything else can move forward, while others should only be done if everything else is complete. Make sure you have a sense of what priority each task has.
 
 ### Communication
+#### Current protocol for task receipt and completion.
+I'm a forgetful person. If you are too, that makes two of us. To maximize clarity and met expectations, here's how we'll keep track of tasks. The entire process is one of specific hand-off.
+
+* **Description:** I'll describe the task verbally, on slack/email. This will usually come at the same time as the task assignment. Ask if any of the basic expectations (those described above) are not clear.
+* **Assignment:** I'll create a "To-Do" task on slack associated with the description, assign it to you, and set a completion date. "To-do" is an app in slack that generates task events associated with users, deadlines, and other things. It lets us track complete/incomplete assignments.
+* **Receipt:**  Once you've understood the task enough to start working on it, put a 'thumbs up' on the slack /todo. Otherwise contact me about what needs to be clarified or changed. For example, maybe I forgot you'll be gone for a week, or that it's finals week.
+* **Completion:** Mark the "To-do" task as 'complete' when you're done. At the same time, send me an update describing the completed task, sharing relevant files, or other.
+
+#### Clarification
 Receiving tasks is the best time to clarify questions, but you may not know what to ask, or even that you have questions until you get started. Other times, questions or problems might come up that not even the project manager would have foreseen. Always, you're strongly encouraged to use your judgment and try to solve the problem in the moment as best you can with the resources you have available. This is where understanding the _spirit_ of a task really pays off, and is also a great way to show your ability to work independently. It's better to ask forgiveness than permission.
 
 However, if there is not enough information for you to go forward for whatever reason, do not hesitate to ask. Task completion is far more important that work being stalled by a complicated problem. Whether another RA, Grad student, or PI, we all strive to maximize communication so that work can be done efficiently. Minimize the time you spend thinking about whether or not to ask or how to ask. This is so important, I'm outlining a template here that you can copy/paste/modify as you like. Short and to the point is ALWAYS a good email/slack message. 
@@ -38,13 +47,6 @@ Gently, briefly, and quickly send reminders as needed. If you're working on task
 >Thanks, 
 >Me"
 
-#### Current protocol for task receipt and completion.
-I'm a forgetful person. If you are too, that makes two of us. To maximize clarity and met expectations, here's how we'll keep track of tasks. The entire process is one of specific hand-off.
-
-* **Description:** I'll describe the task verbally, on slack/email. This will usually come at the same time as the task assignment. Ask if any of the basic expectations (those described above) are not clear.
-* **Assignment:** I'll create a "To-Do" task on slack associated with the description, assign it to you, and set a completion date. "To-do" is an app in slack that generates task events associated with users, deadlines, and other things. It lets us track complete/incomplete assignments.
-* **Receipt:**  Once you've understood the task enough to start working on it, put a 'thumbs up' on the slack /todo. Otherwise contact me about what needs to be clarified or changed. For example, maybe I forgot you'll be gone for a week, or that it's finals week.
-* **Completion:** Mark the "To-do" task as 'complete' when you're done. At the same time, send me an update describing the completed task, sharing relevant files, or other.
 
 #### Working on a task
 Once you've acknowledged and received a task, the significant change is that I'm effectively not going to think about it until you tell me to. While the task is in your hands, document and keep me updated on anything that went outside our prespecified terms. A rule of thumb is, if you've had to make a choice, just let me know what you chose as you're going along (or, let me know if you are not confident in making a choice). If the task takes is going to take more than a week, give me a weekly progress update either at the end of the week, or the beginning of the week. 
