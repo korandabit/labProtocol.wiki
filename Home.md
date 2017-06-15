@@ -23,7 +23,7 @@ Be sure you know about how long it's going to take (hours or weeks) and when you
 Some tasks need to be done before anything else can move forward, while others should only be done if everything else is complete. Make sure you have a sense of what priority each task has.
 
 #### Task Transfer
-I'm a forgetful person. If you are too, that makes two of us. To maximize clarity and met expectations, here's how we'll keep track of tasks. The entire process is one of specific hand-off.
+I'm a forgetful person. If you are too, that makes two of us. To minimize mistakes and confusion, here are guidelines for who is responsible for what, and when.
 
 * **Description:** I'll describe the task verbally, on slack/email. This will usually come at the same time as the task assignment. Ask if any of the basic expectations (those described above) are not clear.
 * **Assignment:** I'll create a "To-Do" task on slack associated with the description, assign it to you, and set a completion date. "To-do" is an app in slack that generates task events associated with users, deadlines, and other things. It lets us track complete/incomplete assignments.
