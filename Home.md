@@ -31,6 +31,11 @@ I'm a forgetful person. If you are too, that makes two of us. To maximize clarit
 * **Receipt:**  Once you've understood the task enough to start working on it, put a 'thumbs up' on the slack /todo. Otherwise contact me about what needs to be clarified or changed. For example, maybe I forgot you'll be gone for a week, or that it's finals week.
 * **Completion:** Mark the "To-do" task as 'complete' when you're done. At the same time, send me an update describing the completed task, sharing relevant files, or other.
 
+#### Working on a task
+Once you've acknowledged and received a task, the significant change is that I'm effectively not going to think about it until you tell me to. While the task is in your hands, document and keep me updated on anything that went outside our prespecified terms. A rule of thumb is, if you've had to make a choice, just let me know what you chose as you're going along (or, let me know if you are not confident in making a choice). If the task takes is going to take more than a week, give me a weekly progress update either at the end of the week, or the beginning of the week. 
+
+We can have in-person meetings anytime we need to, but I'll usually leave that to you to decide.
+
 #### Clarification
 Receiving tasks is the best time to clarify questions, but you may not know what to ask, or even that you have questions until you get started. Other times, questions or problems might come up that not even the project manager would have foreseen. Always, you're strongly encouraged to use your judgment and try to solve the problem in the moment as best you can with the resources you have available. This is where understanding the _spirit_ of a task really pays off, and is also a great way to show your ability to work independently. It's better to ask forgiveness than permission.
 
@@ -47,10 +52,5 @@ Gently, briefly, and quickly send reminders as needed. If you're working on task
 >Thanks, 
 >Me"
 
-
-#### Working on a task
-Once you've acknowledged and received a task, the significant change is that I'm effectively not going to think about it until you tell me to. While the task is in your hands, document and keep me updated on anything that went outside our prespecified terms. A rule of thumb is, if you've had to make a choice, just let me know what you chose as you're going along (or, let me know if you are not confident in making a choice). If the task takes is going to take more than a week, give me a weekly progress update either at the end of the week, or the beginning of the week. 
-
-We can have in-person meetings anytime we need to, but I'll usually leave that to you to decide.
 
 **Continue to [[Project Overview|2. Project Overview]] to learn about methods for project stages.**
