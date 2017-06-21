@@ -1,3 +1,7 @@
+# **ELAN**
+ELAN is a free, easy to install media transcription program. Usually we'll use it to add transcriptions to audio files. 
+You may want ELAN on your personal computer, so [here's a link](https://tla.mpi.nl/tools/tla-tools/elan/download/).
+
 # **Praat**  
 Praat is a free software developed by the University of Amsterdam used to display, analyze, and edit audio files.  We have used it in the lab to measure voice onset times, but it has many other uses.  You can also write scripts within Praat to avoid manually analyzing files.  
 ## Where to find it/installation  
