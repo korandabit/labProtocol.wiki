@@ -29,7 +29,7 @@ There are a lot of YouTube tutorials about Praat.  I found [this one](https://ww
 # **Chronset**
 Chronset is a program which detects voice onset times for short audio files, created by researchers at the Basque Center on Cognition, Brain, and Language. It requires [[MATLAB|Guide: Matlab]]
 ## Where to find it/installation:  
-There is an online [platform](www.bcbl.eu/databases/chronset).  If preferred, you can download the source code from the same page, which needs to be run through MATLAB.
+There is an online [platform](http://www.bcbl.eu/databases/chronset).  If preferred, you can download the source code from the same page, which needs to be run through MATLAB.
 ## Use   
 To use the online program, put up to 500 .WAV files in a ZIP folder with no subdirectory structure (i.e. no folders within the folder).  Then, upload this folder to the Chronset site and enter your email address.  You will eventually receive a .txt file attached to an email containing the names of your files and their VOTs (this may take up to an entire day depending on how many files you uploaded and how many are ahead of yours in the queue).  
 ## Common issues 
