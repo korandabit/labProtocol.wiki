@@ -38,8 +38,8 @@ An offline version of Chronset based on the source code is available on the midd
 * After a few seconds, a black command prompt box will pop up and just sit there blinking while MATLAB starts up. This can take a minute or two.
 * After that, a file selection window will pop up. Use this to select your files. Hold Ctrl while clicking to select multiple files. When you are ready, click "Open".
 * Next, a window titled Output Method will pop up (at the same time, the command prompt window may display an error message about graphics card memory - just ignore it). The Output Method window gives you two options: "Individual" and "Batch".
-1 If you select "Individual", a file selection window will pop up and ask you to select an output directory; Chronset will create individual .csv files in the directory you have selected for each input file, consisting of the input file name and the calculated onset time.
-1 If you select "Batch", a file selection window will pop up and ask you to select an output .csv file; Chronset will create a single a single .csv file at the location you have specified with a row for each input file, consisting of the input file name and its corresponding onset time.
+1. If you select "Individual", a file selection window will pop up and ask you to select an output directory; Chronset will create individual .csv files in the directory you have selected for each input file, consisting of the input file name and the calculated onset time.
+1. If you select "Batch", a file selection window will pop up and ask you to select an output .csv file; Chronset will create a single a single .csv file at the location you have specified with a row for each input file, consisting of the input file name and its corresponding onset time.
 * After you have selected your output directory or output file, Chronset will begin processing files one at a time. The command prompt window will print out the name of the file that is currently being processed. This it slow - it may take a few minutes per file.
 * After all the files are processed, Chronset will close down automatically, and your output files will be ready.
 ## Common issues 
