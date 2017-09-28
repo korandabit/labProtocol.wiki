@@ -16,7 +16,6 @@ install.packages("lme4")
 install.packages("psych")  
 install.packages("ggplot2")  
 install.packages("lmSupport")  
-install.packages("rmarkdown")  
 ```
 You only need to do this once, ever (unless you need to troubleshoot individual packages).
 * **Activate libraries**: At the beginning of each session, you need to activate the libraries you will be using.  
