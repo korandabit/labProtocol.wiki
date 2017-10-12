@@ -29,7 +29,8 @@ library(lmSupport)
 * **Read in data set**:  You need to tell _R_ what data set (i.e. .CSV file) you will be analyzing.  Reading this into R will look roughly similar to this  
 ```r
 exp_data <- read.csv(file = "C:\\Users\\USERNAME\\FOLDER\\CSV-NAME.csv", header = T)  
-# This tells the program where your data set is, what it’s called, and that it has columns that have names.
+# This tells the program where your data set is, what it’s called,  
+# and that it has columns that have names.
 ```  
 or this  
 ```r
