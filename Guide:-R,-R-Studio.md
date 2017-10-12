@@ -26,12 +26,17 @@ library(lmerTest)
 library(ggplot2)  
 library(lmSupport)  
 ```
-* **Read in data set**:  You need to tell _R_ what data set (i.e. .CSV file) you will be analyzing.  Reading this into R will look roughly similar to this:  
+* **Read in data set**:  You need to tell _R_ what data set (i.e. .CSV file) you will be analyzing.  Reading this into R will look roughly similar to this  
 ```r
-exp.path <- "C:\\Users\\USERNAME\\FOLDER\\CSV-NAME.csv"  
-exp <- read.csv(file = exp.path, header = T)  
-```
-This tells the program where your data set is, what it’s called, and that it has columns that have names.  
+exp_data <- read.csv(file = "C:\\Users\\USERNAME\\FOLDER\\CSV-NAME.csv", header = T)  
+# This tells the program where your data set is, what it’s called, and that it has columns that have names.
+```  
+or this  
+```r
+d = load('datastructure.rda')
+# Assumes the file is in the working directory.
+```  
+  
 * **Annotations**: Any text which follows a # in _R_ is considered annotation—i.e., notes to yourself within a script that don’t “do anything”.  This is helpful for remembering what specific commands do, or asking questions someone else may later help with.  
 Annotated text appears green in R Studio.
 ```r
