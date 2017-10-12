@@ -16,7 +16,14 @@ This page defines my data analysis goals and provides guidelines for how these a
 ### Analysis  
 1. Open the **.Rproj** file. If it opens in R-Studio, it should set the working directory to the current folder.  
 2. In R-Studio, navigate to the *File* tab on the bottom-right panel (default position). Open **name_analysis.r** from here.
-3. Run the code from this .r script through the library-loading, and data structure loading commands. Something like this:
-```
-```
+3. Run the code from this .r script through the library-loading, and data structure loading commands. Something like this:  
+
+```r
+library("ddply")
+library("lmSupport")
+# Here are some notes about what this script does.
+load("datastructure.rda")
+```  
+
+4. 
 
