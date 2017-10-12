@@ -1,7 +1,6 @@
-# Purpose
 This page defines my data analysis goals and provides guidelines for how these are are implemented, specifically in R-Studio. It is a description of file structure of data and analysis scripts, as well as my workflow in R-Studio. For a light intro, see [[Guide to R/R-Studio|Guide: R, R Studio]].
 
-### File Structure
+## File Structure
 *Folders*  
 *_original_data* - *.csv, .xlsx, .emerge files for visual inspection and r.*  
 *archive_content*  - *Historical r scripts, coding, and data structures.*
@@ -12,8 +11,9 @@ This page defines my data analysis goals and provides guidelines for how these a
 **name_data.rda** - data file to be used with the analysis.R file.  
 
 **name_data_structures.R** - file used to generate cleaned data structures (.rda files). Dependents: .csv files in *_original_data*
-
-### Running *name_analysis.r*  
+  
+  
+## Running *name_analysis.r*  
 The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here.
 
 1. Open (double-click) the **.Rproj** file. If it opens in R-Studio, it should set the working directory to the current folder.  
