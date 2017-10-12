@@ -14,6 +14,8 @@ This page defines my data analysis goals and provides guidelines for how these a
 **name_data_structures.R** - file used to generate cleaned data structures (.rda files). Dependents: .csv files in *_original_data*
 
 ### Running *name_analysis.r*  
+The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here.
+
 1. Open (double-click) the **.Rproj** file. If it opens in R-Studio, it should set the working directory to the current folder.  
 2. In R-Studio, navigate to the *File* tab on the bottom-right panel (default position). Open **name_analysis.r** from here.
 3. Run the code from this .r script through the library-loading, and data structure loading commands. Something like this:  
@@ -25,9 +27,7 @@ library("lmSupport")
 load("datastructure.rda")
 ```  
 
-### Content 
-The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here.
-
+#### Content  
 A. local recoding or data reshaping for statistics or graphs.  
 ```r  
 # Let's look at a summary by-subject, of the full data set.
