@@ -3,8 +3,8 @@ This page defines my data analysis goals and provides guidelines for how these a
 
 ### File Structure
 *Folders*  
-**_original_data** - *.csv, .xlsx, .emerge files for visual inspection and r.*  
-**archive_content**  - *Historical r scripts, coding, and data structures.*
+*_original_data* - *.csv, .xlsx, .emerge files for visual inspection and r.*  
+*archive_content*  - *Historical r scripts, coding, and data structures.*
 
 *Files*  
 **.Rproj** - Open this first.  
@@ -27,3 +27,36 @@ load("datastructure.rda")
 
 4. Run lines of analyses.
 
+### *name_analysis.r*  
+The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here.
+
+1. local recoding or data reshaping for statistics or graphs.  
+```r  
+# Let's look at a summary by-subject, of the full data set.
+subject_summary = d %>%
+    ddply(.(subject), summarize, average_accuracy = mean(accuracy)) %>%
+    mutate(pass_fail = ifelse(average_accuracy > 50, "Pass", "Fail"))
+```  
+2. analysis for statistics.  
+```r
+subject_performance = lm( average_accuracy ~ (1|subject), data = subject_summary) %>%
+     summary()
+```  
+3. analysis for graphs.  
+```r
+subject_performance = lm( average_accuracy ~ (1|subject), data = subject_summary) %>%
+    summary() %>%
+    propLaterTable(1,100)
+````  
+4. graphs.  
+```r
+# likely you'll see some lines combining summary statistics into a single table:
+for_graph_1 = rbind(model_1, model_2, model_3, model_4)
+# and a line that labels the new table for the graph.
+for_graph_1$categories = c("Category 1","Category 2","Category 1","Category 2")
+
+# Then code for the graph.
+graph_1 = ggplot(data_set, aes(x= x_variable_from_data_set, y = y_variable_from_dataset, fill = grouping_variable)) +
+    geom_bar(stat="identity", position = "dodge")
+# etc.
+```  
