@@ -1,4 +1,4 @@
-This page defines my data analysis goals and provides guidelines for how these are are implemented, specifically in R-Studio. It is a description of file structure of data and analysis scripts, as well as my workflow in R-Studio. For a light intro, see [[Guide to R/R-Studio|Guide: R, R Studio]].
+This page defines my data analysis goals and provides guidelines for how these are implemented, specifically in R-Studio. It is a description of file structure of data and analysis scripts, as well as my workflow in R-Studio. For a light intro to R-Studio, see [[Guide to R/R-Studio|Guide: R, R Studio]].
 
 ## File Structure
 *Folders*  
@@ -6,15 +6,15 @@ This page defines my data analysis goals and provides guidelines for how these a
 *archive_content*  - *Historical r scripts, coding, and data structures.*
 
 *Files*  
-**.Rproj** - Open this first.  
-**name_analysis.r** - Open this within R-Studio (within the project environment).  
-**name_data.rda** - data file to be used with the analysis.R file.  
+*.Rproj* - General project file (see below).  
+*name_analysis.r* - Main analysis file. Processes cleaned data; organized by analyses.  
+*name_data.rda* - data file to be used with the analysis.R file.  
 
-**name_data_structures.R** - file used to generate cleaned data structures (.rda files). Dependents: .csv files in *_original_data*
+*name_data_structures.R* - file used to generate cleaned data structures (.rda files). Dependents: .csv files in *_original_data*
   
   
 ## Running *name_analysis.r*  
-The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here.
+The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here. Code is grouped in terms of analyses (statistics + graph), which should be navigable via the content menu, and should be executable in isolation (though it doesn't hurt to run all preceding code).
 
 1. Open (double-click) the **.Rproj** file. If it opens in R-Studio, it should set the working directory to the current folder.  
 2. In R-Studio, navigate to the *File* tab on the bottom-right panel (default position). Open **name_analysis.r** from here.
