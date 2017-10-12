@@ -39,12 +39,12 @@ subject_summary = d %>%
 ```  
 2. analysis for statistics.  
 ```r
-subject_performance = lm( average_accuracy ~ (1|subject), data = subject_summary) %>%
+subject_performance = lm( average_accuracy ~ 1 + (1|subject), data = subject_summary) %>%
      summary()
 ```  
 3. analysis for graphs.  
 ```r
-subject_performance = lm( average_accuracy ~ (1|subject), data = subject_summary) %>%
+subject_performance = lm( average_accuracy ~ 1 + (1|subject), data = subject_summary) %>%
     summary() %>%
     propLaterTable(1,100)
 ````  
@@ -52,11 +52,12 @@ subject_performance = lm( average_accuracy ~ (1|subject), data = subject_summary
 ```r
 # likely you'll see some lines combining summary statistics into a single table:
 for_graph_1 = rbind(model_1, model_2, model_3, model_4)
+
 # and a line that labels the new table for the graph.
 for_graph_1$categories = c("Category 1","Category 2","Category 1","Category 2")
 
 # Then code for the graph.
-graph_1 = ggplot(data_set, aes(x= x_variable_from_data_set, y = y_variable_from_dataset, fill = grouping_variable)) +
+graph_1 = ggplot(data_set, aes(x= x_variable, y = y_variable, fill = grouping_variable)) +
     geom_bar(stat="identity", position = "dodge")
 # etc.
 ```  
