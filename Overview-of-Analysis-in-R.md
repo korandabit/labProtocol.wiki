@@ -39,12 +39,12 @@ subject_summary = d %>%
 ```  
 2. analysis for statistics.  
 ```r
-subject_performance = lmer( average_accuracy ~ 1 + (1|subject), data = subject_summary) %>%
+subject_performance = lmer(average_accuracy~ 1 + (1|subject), data = subject_summary) %>%
      summary()
 ```  
 3. analysis for graphs.  
 ```r
-subject_performance = lmer( average_accuracy ~ 1 + (1|subject), data = subject_summary) %>%
+subject_performance = lmer(average_accuracy~ 1 + (1|subject), data = subject_summary) %>%
     summary() %>%
     propLaterTable(1,100)
 ````  
