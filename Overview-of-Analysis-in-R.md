@@ -1,5 +1,5 @@
 # Purpose
-This page defines my data analysis goals and provides guidelines for how these are are implemented, specifically in R-Studio. It is a description of file structure of data and analysis scripts, as well as my workflow in R-Studio. For relevant background, see [[Guide to R/R-Studio|Guide: R,R studio]].
+This page defines my data analysis goals and provides guidelines for how these are are implemented, specifically in R-Studio. It is a description of file structure of data and analysis scripts, as well as my workflow in R-Studio. For relevant background, see [[Guide to R/R-Studio|Guide: R,R Studio]].
 
 ### File Structure
 *Folders*
