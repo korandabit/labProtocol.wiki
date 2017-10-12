@@ -14,7 +14,7 @@ This page defines my data analysis goals and provides guidelines for how these a
   
   
 ## Running *name_analysis.r*  
-The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). You can expect three types of code sections here. Code is grouped in terms of analyses (statistics + graph), which should be navigable via the content menu, and should be executable in isolation (though it doesn't hurt to run all preceding code).
+The main analysis script is meant to accomplish two tasks: statistical analysis and graph generation. The script starts with the read in of *globally* cleaned data, that is, trial exclusions that should apply accross the board, and column recodings that might be generally useful, as well as restructuring of full data sets (e.g., long vs wide format). Code is grouped in terms of analyses (statistics + graph), which should be navigable via the content menu, and should be executable in isolation (though it doesn't hurt to run all preceding code).
 
 1. Open (double-click) the **.Rproj** file. If it opens in R-Studio, it should set the working directory to the current folder.  
 2. In R-Studio, navigate to the *File* tab on the bottom-right panel (default position). Open **name_analysis.r** from here.
@@ -28,7 +28,8 @@ load("datastructure.rda")
 ```  
 
 #### Content  
-A. local recoding or data reshaping for statistics or graphs.  
+You can expect three types of code blocks in the name_analysis.R file.  
+A. local recoding, data reshaping, summarizing for statistics or graphs.  
 ```r  
 # Let's look at a summary by-subject, of the full data set.
 subject_summary = d %>%
