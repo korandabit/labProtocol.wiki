@@ -2,7 +2,7 @@
 This page defines my data analysis goals and provides guidelines for how these are are implemented, specifically in R-Studio. It is a description of file structure of data and analysis scripts, as well as my workflow in R-Studio. For a light intro, see [[Guide to R/R-Studio|Guide: R, R Studio]].
 
 ### File Structure
-*Folders*
+*Folders* 
 **_original_data** - *.csv, .xlsx, .emerge files for visual inspection and r.*  
 **archive_content**  - *Historical r scripts, coding, and data structures.*
 
