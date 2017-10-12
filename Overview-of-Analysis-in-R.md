@@ -57,7 +57,7 @@ for_graph_1 = rbind(model_1, model_2, model_3, model_4)
 for_graph_1$categories = c("Category 1","Category 2","Category 1","Category 2")
 
 # Then code for the graph.
-graph_1 = ggplot(data_set, aes(x= x_variable, y = y_variable, fill = grouping_variable)) +
+graph_1 = ggplot(data_set, aes(x= x_var, y = y_var, fill = grouping_var)) +
     geom_bar(stat="identity", position = "dodge")
 # etc.
 ```  
