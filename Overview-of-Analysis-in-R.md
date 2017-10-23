@@ -31,7 +31,7 @@ load("datastructure.rda")
 You can expect three types of code blocks in the name_analysis.R file.  
 A. local recoding, data reshaping, summarizing for statistics or graphs.  
 ```r  
-# Let's look at a summary by-subject, of the full data set.
+# Let's look at a b-subject summary of the data set.
 subject_summary = d %>%
     ddply(.(subject), summarize, average_accuracy = mean(accuracy)) %>%
     mutate(pass_fail = ifelse(average_accuracy > 50, "Pass", "Fail"))
