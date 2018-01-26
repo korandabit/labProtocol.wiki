@@ -47,6 +47,7 @@ exp <- read.csv(file = exp.path, header = T) # this reads in the data file.
 * **File type**: Your data set needs to be in CSV (comma separated values) format.  You can convert from an .xls file to a .csv using the Excel Save As function.  
 * **Syntax**: _R_ syntax may be a bit strange if you're used to other coding languages.  [Here](http://www.computerworld.com/article/2497319/business-intelligence-beginner-s-guide-to-r-syntax-quirks-you-ll-want-to-know.html) is an article going over some of these nuances.  
 ## Resources: 
+* lynda.com has a number of tutorials. They're free as a UW student through my.wisc.edu (search lynda.com). At lynda.com search for this series "Learning R". Chapter 1 and 2 are probably good. 
 * Cheat sheets: There are many cheat sheets [here](https://www.rstudio.com/resources/cheatsheets/).  This [reference card](https://cran.r-project.org/doc/contrib/Short-refcard.pdf) is also helpful (though not very glamorous.)  
 * YouTube tutorials:
 [How to R](https://www.youtube.com/channel/UCAeWj0GhZ94wuvOIYu1XVrg)  
