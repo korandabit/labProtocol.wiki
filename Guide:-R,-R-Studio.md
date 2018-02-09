@@ -53,7 +53,7 @@ exp <- read.csv(file = exp.path, header = T) # this reads in the data file.
 * YouTube tutorials:
 [How to R](https://www.youtube.com/channel/UCAeWj0GhZ94wuvOIYu1XVrg)  
 A [playlist](https://www.youtube.com/playlist?list=PL9HYL-VRX0oSFL5cDLSwDa8jKAa9RG8UR) of R-Studio tutorials
-* Slack debug
+* Use the Slack #debug channel to post questions to see if we can help.
 * We are thinking of creating an LCNL _R_ tutorial! Stay posted.  
   
   
