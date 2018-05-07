@@ -4,6 +4,9 @@ You can download _R_ [here](https://cran.r-project.org/mirrors.html).  Choose an
 And the free desktop version of R Studio can be found [here](https://www.rstudio.com/products/rstudio/download/).  
 
 You should not need an activation or installation key for either of these downloads.  As of Spring 2017 _R_ is not installed on the RA office or running room computers.  
+
+*Install them in this order: R, then R-Studio. After installation, run R-Studio for everything*
+
 ## Use 
 It is easiest to use R-Studio to run _R_. Here is an example of what R-Studio looks like: 
 ![](http://i.imgur.com/eRrRCW7.png)  
