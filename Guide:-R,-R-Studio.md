@@ -1,6 +1,6 @@
 _R_ is a programming language used for performing statistical analyses on data sets. It is the primary way we analyze and visualize (graphs, tables) data in our lab. To use _R_ the coding language, you need _R_ installed on your computer. To simplify much of the coding process, we also use R-Studio, which allows us to manipulate, edit, save and load code for a project.
 ## Where to find it/installation
-You can download _R_ [here](https://cran.r-project.org/mirrors.html).  Choose any US location for your installation source. 
+You can download _R_ [here](https://cloud.r-project.org/).  Choose any US location for your installation source. 
 And the free desktop version of R Studio can be found [here](https://www.rstudio.com/products/rstudio/download/).  
 
 You should not need an activation or installation key for either of these downloads.  As of Spring 2017 _R_ is not installed on the RA office or running room computers.  
