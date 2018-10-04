@@ -16,13 +16,23 @@ A few basic functions
 ![](http://i.imgur.com/ZAYkKFk.png)  
 To zoom back out, click the small button that says ‘out’.  
 * **Crop**: To crop an audio file, highlight the section _you want to get rid of_.  Then, click the drop down tab, ‘Select’ at the top of the screen.  Choose ‘Move start of selection to nearest zero crossing’.  Then click ‘Select’ again- this time, click ‘Move end of selection to nearest zero crossing.’  Then, click ‘Edit’, then ‘Cut’.  The sound file should be reduced to only the selected portion.  Highlight the entire audio, click ‘File’, then ‘Extract selected sound (preserve times)’.  This adds this new segment to the Object List.  Then, in the list, highlight the new file, and click ‘Save’ on the top of the window, then ‘Save as .WAV file’ (usually, unless you want another file format.)  You have to make sure to manually type “filename.WAV”; otherwise, it won’t save as a .WAV file.  This creates a new file in the folder containing the parent file it was cropped from.  If you name it with the same file name as the parent file, it will overwrite that file.  
-## Resources  
+
+## Onset detection.
+Finding the starting point for a word depends partly on the starting sound of the word. A word like 'mat' or 'ear' might start with really big, obvious waves, because the _voicing_ comes early. Some phonemes have later voicing, like 'dog' or 'tat' or 'hard'. Here are some videos that show what that looks like when you're dealing with later voicing.
+
+* [Burst](https://youtu.be/GZMeCEzq2jc?t=73)
+* [Plosives](https://youtu.be/EDNhmBsOXcM?t=208)  
+* Be careful with any videos/descriptions of "Voice Onset Time", because what they're interested in is skipping the unvoiced beginning of a phoneme. we want any and all part of the sound that might precede the voicing. These two videos give examples.  
+
+
+## Other Resources  
+
 * Praat tutorials 
 Very brief [overview](http://www.fon.hum.uva.nl/praat/manual/Intro.html) of a lot of basic Praat functions.
 More in-depth [tutorial](http://savethevowels.org/praat/UsingPraatforLinguisticResearchLatest.pdf)
 There are a lot of YouTube tutorials about Praat.  I found [this one](https://www.youtube.com/watch?v=GZMeCEzq2jc) helpful for learning how to determine VOT.  
 * Praat scripts: [List](https://sites.google.com/site/praatscripts/) of Praat scripts gathered by Google.
-* Debug channel: Always an option.  
+* LCNL slack/ Debug channel: Always an option.  
 
 
 
