@@ -1,6 +1,6 @@
-a gloss of the key details from [this post](http://joeyklee.github.io/friendly-github-intro/guides/github-collaboration-party/).
+# How to git work done without learning it
 
-essential steps to contributing work to a github project, using common language (with git language next to it in parenthesis). 
+essential steps to contributing work to a github project, using common language (with git language next to it in parenthesis). Words in parenthesis are either the buttons to click and/or actions you need to do in git language. This guide follows similar steps to [this post](http://joeyklee.github.io/friendly-github-intro/guides/github-collaboration-party/), which has pictures if you're having trouble.
 
 Disclaimer and purpose: 
 to give you the LEAST you need to know in order to get to work on a project that a git nerd has already started. 
