@@ -9,9 +9,6 @@ assumptions
 To complete git actions, find a button with the git wording. 
 This guide follows similar steps to [this post](http://joeyklee.github.io/friendly-github-intro/guides/github-collaboration-party/), which has pictures if you're having trouble.
 
-Disclaimer and purpose: 
-To give you the LEAST you need to know in order to work on a git project (repository) already started. 
-
 ## 0. nerd asks you to git  
 
 someone, probably a nerd, 
