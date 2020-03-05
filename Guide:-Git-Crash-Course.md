@@ -12,10 +12,12 @@ This guide is for you if you've got better things to do than worry about what.
 someone, probably a nerd, 
 has asked you to work on a project (repository, repo) hosted on github.
 
-## 1.make a copy (fork)
+## 1.make a copy 
+### _fork_
 make a copy (fork) of the project
 
-## 2.start a task (branch)
+## 2.start a task
+### _branch_
 give a name to the task you're starting.
 
 ## 3.edit (change) something
