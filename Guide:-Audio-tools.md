@@ -1,12 +1,14 @@
-# **ELAN**
+# Audio inspection and annotation 
+## **ELAN**
 ELAN is a free, easy to install media transcription program. Usually we'll use it to add transcriptions to audio files. 
 You may want ELAN on your personal computer, so [here's a link](https://tla.mpi.nl/tools/tla-tools/elan/download/).
 
-# **Praat**  
+## **Praat**  
 Praat is a free software developed by the University of Amsterdam used to display, analyze, and edit audio files.  We have used it in the lab to measure voice onset times, but it has many other uses.  You can also write scripts within Praat to avoid manually analyzing files.  
 ## Where to find it/installation  
 Praat is installed on one of the RA office computers (the right-most one furthest from the doorway?).  Otherwise, it is free to download [here](http://www.fon.hum.uva.nl/praat/download_win.html). You do not need any activation key or license.
-## Use
+
+### Use
 Here is an example of what Praat looks like with an audio file open: 
 ![](http://i.imgur.com/ZU8C1Ga.png)  
 A few basic functions
@@ -17,7 +19,7 @@ A few basic functions
 To zoom back out, click the small button that says ‘out’.  
 * **Crop**: To crop an audio file, highlight the section _you want to get rid of_.  Then, click the drop down tab, ‘Select’ at the top of the screen.  Choose ‘Move start of selection to nearest zero crossing’.  Then click ‘Select’ again- this time, click ‘Move end of selection to nearest zero crossing.’  Then, click ‘Edit’, then ‘Cut’.  The sound file should be reduced to only the selected portion.  Highlight the entire audio, click ‘File’, then ‘Extract selected sound (preserve times)’.  This adds this new segment to the Object List.  Then, in the list, highlight the new file, and click ‘Save’ on the top of the window, then ‘Save as .WAV file’ (usually, unless you want another file format.)  You have to make sure to manually type “filename.WAV”; otherwise, it won’t save as a .WAV file.  This creates a new file in the folder containing the parent file it was cropped from.  If you name it with the same file name as the parent file, it will overwrite that file.  
 
-## Onset detection.
+### Onset detection.
 Finding the starting point for a word depends partly on the starting sound of the word. A word like 'mat' or 'ear' might start with really big, obvious waves, because the _voicing_ comes early. Some phonemes have later voicing, like 'dog' or 'tat' or 'hard'. Here are some videos that show what that looks like when you're dealing with later voicing.
 
 * [Burst](https://youtu.be/GZMeCEzq2jc?t=73)
@@ -25,7 +27,7 @@ Finding the starting point for a word depends partly on the starting sound of th
 * Be careful with any videos/descriptions of "Voice Onset Time", because what they're interested in is skipping the unvoiced beginning of a phoneme. we want any and all part of the sound that might precede the voicing. These two videos give examples.  
 
 
-## Other Resources  
+### Other Resources  
 
 * Praat tutorials 
 Very brief [overview](http://www.fon.hum.uva.nl/praat/manual/Intro.html) of a lot of basic Praat functions.
@@ -35,14 +37,27 @@ There are a lot of YouTube tutorials about Praat.  I found [this one](https://ww
 * LCNL slack/ Debug channel: Always an option.  
 
 
+# onset auto-detect
 
-# **Chronset**
+## **FAVE - Aligner**
+[Py script](https://github.com/JoFrhwld/FAVE/wiki/FAVE-align) that extracts utterance timing from an audio file. Requires a transcript, outputs timing for onset and offset at the phonetic or word level. Open-source software which requires PRAAT (below). 
+
+## cloud-based platform(s)
+
+IBM watson keyword spotting, and Google speech-to-text are two we've used. Here's a [wrapper for Watson](https://github.com/korandabit/WatsonKeywordSpotting). 
+
+Chronset (below) and Fave (above) have online versions useful for demo-ing.
+
+## **Chronset**
 Chronset is a program which detects voice onset times for short audio files, created by researchers at the Basque Center on Cognition, Brain, and Language. It requires [[MATLAB|Guide: Matlab]]
-## Where to find it/installation:  
+
+### Where to find it/installation:  
 There is an online [platform](http://www.bcbl.eu/databases/chronset).  If preferred, you can download the [source code](http://www.bcbl.eu/databases/chronset/chronset_v1.zip) from the same page, which needs to be run through MATLAB. An offline Chronset program is available on the middle computer in the RA room (622). Ask Mark or Calvin about getting this program on your own computer (Note: Requires MATLAB or MATLAB Runtime).
-## Online Use   
+
+### Online Use   
 To use the online program, put up to 500 .WAV files in a ZIP folder with no subdirectory structure (i.e. no folders within the folder).  Then, upload this folder to the Chronset site and enter your email address.  You will eventually receive a .txt file attached to an email containing the names of your files and their VOTs (this may take up to an entire day depending on how many files you uploaded and how many are ahead of yours in the queue).
-## Offline Use  
+
+### Offline Use  
 An offline version of Chronset based on the source code is available on the middle PC in the RA room (622).
 * In the Start Menu, search for Chronset and open it. It may give you a warning about running it - just click "Run". 
 * After a few seconds, a black command prompt box will pop up and just sit there blinking while MATLAB starts up. This can take a minute or two.
@@ -52,10 +67,12 @@ An offline version of Chronset based on the source code is available on the midd
 1. If you select "Batch", a file selection window will pop up and ask you to select an output .csv file; Chronset will create a single a single .csv file at the location you have specified with a row for each input file, consisting of the input file name and its corresponding onset time.
 * After you have selected your output directory or output file, Chronset will begin processing files one at a time. The command prompt window will print out the name of the file that is currently being processed. This it slow - it may take a few minutes per file.
 * After all the files are processed, Chronset will close down automatically, and your output files will be ready.
-## Common issues 
+
+### Common issues 
 **Upload specifications (Online Use)**: .ZIP folder; no subdirectory structure; up to 500 short audio files (around 2-3 seconds); must be a .WAV file; folder must be less than 500MB in size.  
 **Memory Limitations (Offline Use)**: Calculating onset times is memory intensive, so try to keep the input files small. If you run into memory issues, try again with all other programs closed. Chronset only processes one file at a time, and writes its output as it goes along, so if Chronset crashes in the middle of processing a lot of files, you won't lose the output from before the crash.  
-## Resources  
+
+### Resources  
 The creators of Chronset can be reached via email at chronset@bcbl.eu.  
 
 ## Additional resources for coding
